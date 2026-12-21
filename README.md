@@ -5,4 +5,4 @@
 
 คำอธิบาย/Description : England & ไทย
 
-How I got started with scripting: At first, I used AI to create scripts because I didn’t know how to code. Later, I began learning to write them myself. Here is a scripting project I built using AI—feel free to try it out; I’m sharing the source code!
+At first, I used AI to create scripts because I didn’t know how to code. Later, I began learning to write them myself. Here is a scripting project I built using AI—feel free to try it out; I’m sharing the source code!
